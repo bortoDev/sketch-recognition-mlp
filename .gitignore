@@ -1,0 +1,13 @@
+# Course files downloaded by the notebook (not redistributed)
+*.npz
+quickdraw.py
+
+# Outputs of a new run
+/model.safetensors
+notebook/model.safetensors
+*.pt
+checkpoint*/
+
+__pycache__/
+.ipynb_checkpoints/
+.venv*/
